@@ -1,9 +1,6 @@
 server:
   port: 8000
 
-jwt:
-  secret: ${JWT_SECRET}
-
 spring:
   application:
    name: api-gateway
@@ -20,4 +17,4 @@ spring:
     oauth2:
       resourceserver:
         jwt:
-          issuer-uri: http://localhost:8180/realms/shop
+          issuer-uri: ${KEYCLOAK_ISSUER_URI:http://localhost:8180/realms/shop}
